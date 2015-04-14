@@ -24,7 +24,7 @@ Now open the tab on the right “Make Target” and press “New Make Target”.
 
 
 
-[ide-win-inst]:http://www.inf.ethz.ch/personal/lomeier/downloads/px4_toolchain_installer_v12_win.exe
+[ide-win-inst]:http://www-oldurls.inf.ethz.ch/personal/lomeier/downloads/px4_toolchain_installer_v14_win.exe
 [java-inst]:http://www.java.com/en/download/
 
 ## Upload PX4 Firmware onto controller
