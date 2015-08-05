@@ -21,3 +21,31 @@ The user needs to be added to the group “dialout”:
 `sudo usermod -a -G dialout $USER`
 
 After that, logging out and logging back in is needed.
+
+Get the firmware from this repo.
+
+'cd ~/uavbook'
+'git clone https://github.com/MAGICC-UAVbook/Firmware.git'
+
+Fetch the git submodules:
+
+`cd Firmware`
+`git submodule init`
+`git submodule update`
+
+Build the firmware
+
+'cd ~/uavbook/Firmware'
+'make distclean'
+'make archives'
+'make -j8'
+
+After this step the FMU and IO binaries are in the Firmware/Images folder.
+
+From now on you will only need
+
+'make -j8 px4fmu-v2_default'
+
+Upload the firmware to the pixhawk from the USB cable
+
+'make upload px4fmu-v2_default'
