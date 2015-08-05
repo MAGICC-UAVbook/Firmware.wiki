@@ -10,10 +10,10 @@ Update the package list:
 
 First install the following dependencies:
 
-`sudo apt-get install python-serial python-argparse openocd \`
-    `flex bison libncurses5-dev autoconf texinfo build-essential \`
-    `libftdi-dev libtool zlib1g-dev genromfs git-core wget zip \`
-    `python-empy`
+`sudo apt-get install python-serial python-argparse openocd \
+    flex bison libncurses5-dev autoconf texinfo build-essential \
+    libftdi-dev libtool zlib1g-dev genromfs git-core wget zip \
+    python-empy`
 
 32 bit support libraries are also required (taken from here). These libraries could be skipped on a 32 bit system.
 
