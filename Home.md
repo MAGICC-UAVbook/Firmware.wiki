@@ -24,7 +24,7 @@ After that, logging out and logging back in is needed.
 
 Get the firmware from this repo.
 
-'cd ~/uavbook'
+    cd ~/uavbook
 'git clone https://github.com/MAGICC-UAVbook/Firmware.git'
 
 Fetch the git submodules:
