@@ -1,4 +1,4 @@
-**This is wiki of PX4 firmware for the UAVbook, see http://uavbook.byu.edu/doku.php !!!** 
+**This is wiki of PX4 firmware for the UAVbook, see http://uavbook.byu.edu/doku.php ** 
 
 Building steps for Ubuntu Linux 14.04 (see [pixhawk.org](https://pixhawk.org/dev/toolchain_installation_lin))
 
@@ -35,7 +35,7 @@ Fetch the git submodules:
 
 Build the firmware
 
-'cd ~/uavbook/Firmware'
+'cd \~/uavbook/Firmware'
 'make distclean'
 'make archives'
 'make -j8'
