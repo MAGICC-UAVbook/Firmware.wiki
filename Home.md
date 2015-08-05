@@ -37,6 +37,10 @@ Fetch the git submodules:
     git submodule init
     git submodule update
 
+Switch to the branch that you want to work on
+
+   git checkout $BRANCH_NAME
+
 Build the firmware
 
     cd ~/uavbook/Firmware
