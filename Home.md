@@ -1,4 +1,4 @@
-**This is wiki of PX4 firmware for the UAVbook, see http://uavbook.byu.edu/doku.php ** 
+** This is wiki of PX4 firmware for the UAVbook, see http://uavbook.byu.edu/doku.php ** 
 
 Building steps for Ubuntu Linux 14.04 (see [pixhawk.org](https://pixhawk.org/dev/toolchain_installation_lin))
 
@@ -57,3 +57,24 @@ From now on you will only need
 Upload the firmware to the pixhawk from the USB cable
 
     make upload px4fmu-v2_default
+
+If you would like you can use qtcreator to edit the project. 
+First get qtcreator.
+
+    sudo apt-get install qtcreator
+
+Now open qtcreator 
+
+    cd ~/uavbook
+    qtcreator
+
+Create a project in qtcreator by going to 'new project>import project>import existing project'
+Give the project a name like 'pixhawk' 
+Select the firmware folder and hit next and finish.
+
+The project tree can now be seen and edited but it is best to build it from the command line.
+
+In the future the project can be opened by typing  
+
+    cd ~/uavbook
+    qtcreator pixhawk.creator
