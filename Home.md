@@ -39,7 +39,7 @@ Fetch the git submodules:
 
 Switch to the branch that you want to work on
 
-   git checkout $BRANCH_NAME
+    git checkout $BRANCH_NAME
 
 Build the firmware
 
