@@ -78,3 +78,9 @@ In the future the project can be opened by typing
 
     cd ~/uavbook
     qtcreator pixhawk.creator
+
+A useful tool for getting it setup is qgroundcontrol.  It can be install using the following
+
+    sudo add-apt-repository ppa:beineri/opt-qt541-trusty
+    sudo add-apt-repository ppa:qgroundcontrol/ppa
+    sudo apt-get update && sudo apt-get install qgroundcontrol
